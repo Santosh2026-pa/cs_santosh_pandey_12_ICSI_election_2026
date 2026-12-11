@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CS Pandey Santosh | Serial No. 12 | ICSI Central Council Election 2026</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #f4f6fb; }
+    .gold-gradient { background: linear-gradient(135deg, #d4af37 0%, #f3e5ab 50%, #aa8222 100%); }
+    .navy-gradient { background: linear-gradient(135deg, #0b1d3a 0%, #163260 100%); }
+    .tab-active { background-color: #0b1d3a; color: #ffffff; box-shadow: 0 4px 12px rgba(11, 29, 58, 0.25); }
+  </style>
+</head>
+<body class="text-slate-800 min-h-screen flex flex-col">
+
+  <!-- TOP NAVIGATION TABS (3 SLIDES) -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur border-b border-slate-200 shadow-sm">
+    <div class="max-w-4xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-2">
+      <div class="flex items-center gap-2">
+        <span class="navy-gradient text-amber-300 font-extrabold text-sm px-3 py-1 rounded-full tracking-wide">
+          BALLOT SR. NO. 12
+        </span>
+        <span class="font-bold text-slate-900 text-sm sm:text-base hidden sm:inline">CS Pandey Santosh</span>
+      </div>
+      <nav class="flex bg-slate-100 p-1 rounded-xl w-full sm:w-auto justify-between sm:justify-end gap-1">
+        <button onclick="switchTab('home')" id="btn-home" class="tab-btn tab-active flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition">
+          Voter Search
+        </button>
+        <button onclick="switchTab('booths')" id="btn-booths" class="tab-btn text-slate-600 hover:text-slate-900 flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition">
+          All Booths (41)
+        </button>
+        <button onclick="switchTab('nearest')" id="btn-nearest" class="tab-btn text-slate-600 hover:text-slate-900 flex-1 sm:flex-initial px-3.5 py-2 rounded-lg text-xs sm:text-sm font-semibold transition">
+          Nearest Booth
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="flex-grow max-w-4xl w-full mx-auto px-4 py-6">
+
+    <!-- ==================== SLIDE 1: CANDIDATE HERO + BOOTH SEARCH + CONTACT ==================== -->
+    <section id="tab-home" class="space-y-6">
+      
+      <!-- Candidate Profile Card -->
+      <div class="navy-gradient rounded-3xl p-6 sm:p-8 text-white shadow-xl relative overflow-hidden">
+        <div class="flex flex-col sm:flex-row items-center gap-6 relative z-10">
+          
+          <!-- Candidate Photo + Serial Badge -->
+          <div class="relative shrink-0">
+            <div class="w-32 h-32 sm:w-36 sm:h-36 rounded-2xl border-4 border-amber-400 overflow-hidden bg-slate-800 shadow-lg flex items-center justify-center">
+              <!-- Replace candidate.jpg with actual photo -->
+              <img src="candidate.jpg" alt="CS Pandey Santosh" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" class="w-full h-full object-cover">
+              <div style="display:none;" class="w-full h-full flex-col items-center justify-center text-center p-2 text-amber-300 font-bold text-xs">
+                <span>CS PANDEY SANTOSH</span>
+                <span class="text-[10px] text-slate-300 mt-1">(Upload candidate.jpg)</span>
+              </div>
+            </div>
+            <div class="gold-gradient text-slate-950 font-extrabold text-xs px-3 py-1 rounded-full shadow-md text-center -mt-3 mx-auto w-max border border-white">
+              SERIAL NO. 12
+            </div>
+          </div>
+
+          <!-- Candidate Info & Manifesto CTA -->
+          <div class="text-center sm:text-left flex-grow">
+            <p class="text-amber-300 text-xs font-semibold uppercase tracking-widest mb-1">
+              By the ICSI, For the ICSI & To the ICSI
+            </p>
+            <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-white">
+              CS PANDEY SANTOSH
+            </h1>
+            <p class="text-slate-200 text-sm sm:text-base font-medium mt-1">
+              Chairperson, ICSI-NIRC (2026)
+            </p>
+            <p class="text-slate-300 text-xs sm:text-sm mt-1">
+              Candidate for Election to the <strong class="text-white">Central Council of The ICSI</strong>
+            </p>
+
+            <div class="mt-4 flex flex-wrap justify-center sm:justify-start gap-3">
+              <button onclick="openManifesto()" class="gold-gradient text-slate-950 font-bold text-sm px-5 py-2.5 rounded-xl shadow hover:opacity-95 transition flex items-center gap-2">
+                <span>📜 Read Vision & Manifesto (12 Goals)</span>
+              </button>
+              <a href="PANDEY SANTOSH-VISION DOCUMENT-MANIFESTO-CC ELECTIONS.pdf" target="_blank" class="bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold text-sm px-4 py-2.5 rounded-xl transition">
+                Download PDF
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Voter Booth Lookup Box -->
+      <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-md border border-slate-200/80">
+        <div class="mb-5">
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-700 bg-blue-50 px-3 py-1 rounded-full">
+            NIRC Electoral Roll Lookup
+          </span>
+          <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-2">
+            Find Your Allotted Polling Booth
+          </h2>
+          <p class="text-slate-500 text-sm mt-1">
+            Enter your <strong>Name</strong> or <strong>Membership No.</strong> (e.g., ACS-59386 or 59386) to view your registered details and designated booth.
+          </p>
+        </div>
+
+        <div class="relative">
+          <input 
+            type="text" 
+            id="voterSearchInput" 
+            oninput="searchVoters()" 
+            placeholder="Type Member Name or Membership Number..." 
+            class="w-full pl-4 pr-12 py-4 rounded-2xl border-2 border-slate-200 focus:border-blue-900 focus:outline-none text-base font-medium bg-slate-50 focus:bg-white transition"
+          />
+          <span class="absolute right-4 top-4 text-slate-400 text-xl">🔍</span>
+        </div>
+
+        <!-- Search Results List -->
+        <div id="voterResults" class="mt-4 space-y-2 max-h-80 overflow-y-auto"></div>
+
+        <!-- Selected Voter Detail Card -->
+        <div id="selectedVoterCard" class="hidden mt-6 bg-gradient-to-br from-blue-50 to-indigo-50 border-2 border-blue-200 rounded-2xl p-5 sm:p-6">
+          <div class="flex justify-between items-start gap-4">
+            <div>
+              <span id="svMemNo" class="bg-blue-900 text-white text-xs font-bold px-3 py-1 rounded-lg"></span>
+              <h3 id="svName" class="text-xl font-extrabold text-slate-900 mt-2"></h3>
+              <p id="svDesignation" class="text-sm text-slate-600 font-medium mt-0.5"></p>
+              <p id="svAddress" class="text-xs text-slate-500 mt-1"></p>
+            </div>
+            <button onclick="document.getElementById('selectedVoterCard').classList.add('hidden')" class="text-slate-400 hover:text-slate-700 text-sm font-bold">✕</button>
+          </div>
+
+          <div class="mt-4 pt-4 border-t border-blue-200/80">
+            <p class="text-xs font-bold uppercase tracking-wider text-blue-800">Allotted Polling Booth</p>
+            <div class="mt-2 bg-white rounded-xl p-4 border border-blue-100 shadow-sm flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div>
+                <span id="svBoothCode" class="inline-block bg-amber-100 text-amber-900 font-extrabold text-sm px-3 py-1 rounded-lg"></span>
+                <p id="svBoothAddress" class="text-sm font-semibold text-slate-800 mt-1.5"></p>
+              </div>
+              <a id="svMapLink" href="#" target="_blank" class="shrink-0 bg-blue-900 hover:bg-blue-800 text-white text-xs font-bold px-4 py-3 rounded-xl text-center transition">
+                📍 Open in Google Maps
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom Contact & Voting Schedule Card -->
+      <div class="bg-white rounded-3xl p-6 shadow-md border border-slate-200/80 grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div>
+          <h3 class="text-sm font-extrabold uppercase tracking-wider text-slate-900 mb-3">
+            🗓️ Election Schedule (2026)
+          </h3>
+          <ul class="space-y-2 text-sm text-slate-600">
+            <li class="bg-slate-50 p-3 rounded-xl border border-slate-100">
+              <strong class="text-slate-900">17th & 18th Dec 2026 (Thu & Fri):</strong><br>
+              Polling Booths at <strong>Delhi & Gurugram</strong> (8:00 AM – 8:00 PM)
+            </li>
+            <li class="bg-slate-50 p-3 rounded-xl border border-slate-100">
+              <strong class="text-slate-900">18th Dec 2026 (Friday):</strong><br>
+              All Other NIRC Places & <strong>Remote E-Voting</strong> (8:00 AM – 8:00 PM)
+            </li>
+          </ul>
+        </div>
+
+        <div class="flex flex-col justify-between bg-slate-900 text-white rounded-2xl p-5">
+          <div>
+            <span class="text-amber-400 text-xs font-bold uppercase tracking-wider">Connect With Candidate</span>
+            <h3 class="text-lg font-extrabold mt-1">CS Pandey Santosh</h3>
+            <p class="text-slate-300 text-xs mt-1">Humbly Seeking Your First / Best Preference Vote (Serial No. 12)</p>
+          </div>
+          <div class="mt-4 space-y-2 text-sm">
+            <a href="tel:+919999202268" class="flex items-center gap-2 text-amber-300 hover:underline font-semibold">
+              📞 +91 99992 02268
+            </a>
+            <a href="https://wa.me/919999202268" target="_blank" class="flex items-center gap-2 text-emerald-400 hover:underline font-semibold">
+              💬 Chat on WhatsApp
+            </a>
+            <a href="mailto:santoshpandey.pcs@gmail.com" class="flex items-center gap-2 text-slate-200 hover:underline text-xs sm:text-sm">
+              ✉️ santoshpandey.pcs@gmail.com
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- ==================== SLIDE 2: ALL POLLING BOOTHS (N-1 to N-41) ==================== -->
+    <section id="tab-booths" class="hidden space-y-5">
+      <div class="bg-white rounded-3xl p-6 shadow-md border border-slate-200/80">
+        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900">All NIRC Polling Booths (N-1 to N-41)</h2>
+        <p class="text-slate-500 text-sm mt-1">Complete list of designated polling booths across Northern India Regional Constituency.</p>
+        
+        <div class="mt-4 flex flex-col sm:flex-row gap-3">
+          <input type="text" id="allBoothFilter" oninput="renderAllBooths()" placeholder="Filter by Booth No (e.g. N-1), City (Delhi, Jaipur, Noida)..." class="flex-grow px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 focus:bg-white focus:outline-none focus:border-blue-900 text-sm">
+          <select id="cityDropdown" onchange="renderAllBooths()" class="px-4 py-3 rounded-xl border border-slate-200 bg-slate-50 text-sm font-semibold text-slate-700">
+            <option value="">All Cities</option>
+            <option value="Delhi">New Delhi / Delhi</option>
+            <option value="Gurugram">Gurugram</option>
+            <option value="Noida">Noida / Greater Noida</option>
+            <option value="Ghaziabad">Ghaziabad</option>
+            <option value="Faridabad">Faridabad</option>
+            <option value="Jaipur">Jaipur</option>
+            <option value="Chandigarh">Chandigarh / Mohali / Panchkula</option>
+            <option value="Lucknow">Lucknow / Kanpur / Agra / Varanasi</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="allBoothsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+    </section>
+
+    <!-- ==================== SLIDE 3: NEAREST BOOTH BY AREA / PINCODE ==================== -->
+    <section id="tab-nearest" class="hidden space-y-5">
+      <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-md border border-slate-200/80">
+        <span class="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full">
+          Location & Pincode Finder
+        </span>
+        <h2 class="text-xl sm:text-2xl font-extrabold text-slate-900 mt-2">Find Nearest Polling Booth by Area</h2>
+        <p class="text-slate-500 text-sm mt-1">
+          Enter your <strong>Locality, Sector, City, or 6-digit Pincode</strong> (e.g., <em>Rohini, Dwarka, Laxmi Nagar, Sector 62, 110085, 122001</em>) to discover nearby polling centers.
+        </p>
+
+        <div class="mt-5">
+          <input 
+            type="text" 
+            id="areaSearchInput" 
+            oninput="findNearestBooths()" 
+            placeholder="Enter Area, Landmark, City, or Pincode..." 
+            class="w-full px-4 py-4 rounded-2xl border-2 border-slate-200 focus:border-emerald-700 focus:outline-none text-base font-medium bg-slate-50 focus:bg-white transition"
+          />
+        </div>
+
+        <div id="nearestBoothResults" class="mt-6 space-y-4"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== MANIFESTO MODAL ==================== -->
+  <div id="manifestoModal" class="hidden fixed inset-0 z-50 bg-slate-950/75 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white rounded-3xl max-w-3xl w-full max-h-[88vh] flex flex-col shadow-2xl overflow-hidden">
+      <div class="navy-gradient p-5 sm:p-6 text-white flex justify-between items-center">
+        <div>
+          <span class="text-amber-300 text-xs font-bold uppercase tracking-wider">Vision Document (2027 – 2030)</span>
+          <h2 class="text-xl font-extrabold">CS Pandey Santosh — 12 Goals & Achievements</h2>
+        </div>
+        <button onclick="closeManifesto()" class="bg-white/10 hover:bg-white/20 w-9 h-9 rounded-full flex items-center justify-center font-bold">✕</button>
+      </div>
+      
+      <div class="p-6 overflow-y-auto space-y-6 text-sm text-slate-700">
+        <div class="bg-amber-50 border border-amber-200 rounded-2xl p-4">
+          <h3 class="font-extrabold text-amber-950 text-base mb-2">Key Highlights as Chairperson, ICSI-NIRC (2026)</h3>
+          <ul class="list-disc pl-5 space-y-1 text-slate-800">
+            <li>Constituted <strong>Student Outreach Squad</strong> & <strong>Judgement Analysis Squad</strong>.</li>
+            <li>Pioneered Gender Neutrality ('Chairperson') & mandated <strong>1/3rd Women Representation</strong> in all NIRC committees.</li>
+            <li>Mobilized <strong>₹22 Lakh+ Sponsorship</strong> (2023–2026) & <strong>₹45+ Lakh</strong> towards Gurugram Chapter land acquisition.</li>
+            <li>Introduced <strong>Hybrid Mode for Placement Drives</strong> & exclusive Business Standard / NYT subscriptions.</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="font-extrabold text-slate-900 text-lg mb-3">12 Vision Goals for the Profession (2027–2030)</h3>
+          <div id="visionGoalsList" class="grid grid-cols-1 sm:grid-cols-2 gap-3"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== JAVASCRIPT LOGIC & DATA ==================== -->
+  <script>
+    // 1. ALL 41 OFFICIAL NIRC POLLING BOOTHS (Extracted from ICSI Voter List PDF)
+    const BOOTHS = [
+      { code: "N-1", city: "New Delhi", pin: "110005", area: "Prasad Nagar Karol Bagh Patel Nagar Rajinder Nagar Pitampura NSP Punjabi Bagh Moti Nagar Kirti Nagar Tilak Nagar", address: "Northern India Regional Office of the ICSI, ICSI-NIRC Premises, Plot No. 4 Prasad Nagar, New Delhi 110005" },
+      { code: "N-2", city: "New Delhi", pin: "110065", area: "Ishwar Nagar New Friends Colony Jasola Okhla Sarita Vihar Vasant Kunj Lajpat Nagar Defence Colony East of Kailash Badarpur", address: "Kasturba Balika Vidyalaya, Ishwar Nagar, New Delhi 110065" },
+      { code: "N-3", city: "Delhi", pin: "110032", area: "Shahdara Dilshad Garden Vivek Vihar Krishna Nagar Geeta Colony Yamuna Vihar Karawal Nagar Bhajanpura", address: "Shyam Lal College, GT Road Shahdara, Delhi 110032" },
+      { code: "N-4", city: "New Delhi", pin: "110003", area: "Lodhi Road Hauz Khas Green Park Greater Kailash GK South Ex Kotla Mubarakpur", address: "Delhi Tuberculosis Association, 9, Institutional Area, Lodhi Road, New Delhi 110003" },
+      { code: "N-5", city: "Delhi", pin: "110096", area: "Vasundhara Enclave Mayur Vihar Laxmi Nagar Preet Vihar Patparganj IP Extension Karkardooma Anand Vihar Shakarpur", address: "Evergreen Public School, Vasundhara Enclave, Near Dharamshila Hospital, Delhi 110096" },
+      { code: "N-6", city: "New Delhi", pin: "110017", area: "Sheikh Sarai Saket Malviya Nagar Kalkaji CR Park Chhatarpur Alaknanda Nehru Place", address: "Saheed Bhagat Singh College, Sheikh Sarai, Phase-II, New Delhi 110017" },
+      { code: "N-7", city: "New Delhi", pin: "110078", area: "Dwarka Uttam Nagar Janakpuri Najafgarh Palam Nangloi Aerocity Mahipalpur Hari Nagar", address: "Deen Dayal Upadhyay College, Sector-3, Dwarka, New Delhi 110078" },
+      { code: "N-8", city: "New Delhi", pin: "110001", area: "Mandir Marg Connaught Place CP Bhikaji Cama Place RK Puram Keshav Puram Tri Nagar Lawrence Road Vasant Vihar", address: "Harcourt Butler Sr. Secondary School, Mandir Marg, Adjoining Birla Mandir, New Delhi 110001" },
+      { code: "N-9", city: "Delhi", pin: "110085", area: "Rohini Shalimar Bagh Prashant Vihar Paschim Vihar Rajouri Garden Burari Adarsh Nagar Azadpur Sultanpuri Budh Vihar", address: "Decent Public School, H-34, Sector - 3, Rohini, Delhi 110085" },
+      { code: "N-10", city: "Gurugram", pin: "122002", area: "Sector 32 Jharsa Road Sohna Road Civil Lines Gurugram", address: "Gurugram Chapter of NIRC of the ICSI, 01st Floor, Deenbandhu Sir Chhotu Ram Bhawan, Jharsa Road, Behind Shiv Mandir, Sector-32, Gurugram-122002" },
+      { code: "N-11", city: "Gurugram", pin: "122001", area: "Sector 10A Old Gurgaon Palam Vihar Udyog Vihar Cyber City Gurugram", address: "Alpine Convent School, Site No. 1, Sector 10A, Near CIA Police Station, Gurugram 122001" },
+      { code: "N-12", city: "Gurugram", pin: "122001", area: "Sector 56 Golf Course Road DLF Phase Sushant Lok Gurugram", address: "Alpine Convent School, Behind Jalvayu Towers, Block B, Sector-56, Gurugram 122001" },
+      { code: "N-13", city: "Jaipur", pin: "302004", area: "Jhalana Doongri Jaipur", address: "Jaipur Chapter of N
